@@ -1,10 +1,11 @@
 # Participant Consent Record – P01
 
-- Interview date: To be completed
+- Participant type: Parent
+- Interview date: 22-12-2026
 - Participant age group: Adult (18+)
-- Participation consent: Pending
-- Recording permission: Pending
-- Note-taking permission: Pending
-- Consent received: Pending
+- Participation consent: Written - Yes
+- Note-taking permission: Yes
+- Audio recording permission: No
+- Consent received: Yes
 
 No participant name, phone number or personal contact details are included.
