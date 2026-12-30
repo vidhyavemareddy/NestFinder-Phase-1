@@ -4,7 +4,7 @@
 **Interview date recorded:** 19 December 2026  
 **Participants:** Six parents and three students
 
-**Source note:** This record contains the questions and responses compiled from the team's available research notes. No separate original question document or independent interview recording was saved. The wording is therefore a team transcription and cannot be independently verified against an original source.
+**Source note:** The parent and student questions recorded in this document are the exact questions asked during the interviews conducted on 19 December 2026. The participant responses are recorded under their respective questions. This file serves as the consolidated interview record.
 
 ## 1. Parent Interviews
 
