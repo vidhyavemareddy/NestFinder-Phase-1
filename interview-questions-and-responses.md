@@ -211,3 +211,21 @@ Finding affordable hostels with good facilities is difficult.
 **5. What features would you like in NestFinder?**
 
 Price comparison, walking distance, room availability and safety details.
+
+
+## 3. Interview Source Evidence
+
+### Parent Interviews
+- Source: Six parent phone-call interview transcripts.
+- Date: 19 December 2026.
+- Participants: Asha, Nandu, Srinu, Srija, Padma and Ramu.
+- The transcripts document the questions asked and participants' responses.
+
+### Student Interviews
+- Source: WhatsApp chat titled "NestFinder Student Interviews".
+- Date: 19 December 2026.
+- Participants: Amulya, Uma and Sahithi.
+- The WhatsApp conversation documents the questions and responses with timestamps.
+
+### Documentation Note
+Parent and student interview sources are documented separately according to their interview methods.
